@@ -1,0 +1,59 @@
+2026-03-19 02:16:25,990 INFO Greenhouse: fetching https://boards-api.greenhouse.io/v1/boards/stripe/jobs
+2026-03-19 02:16:28,566 INFO Greenhouse: fetching https://boards-api.greenhouse.io/v1/boards/okta/jobs
+2026-03-19 02:16:29,949 INFO Greenhouse: fetching https://boards-api.greenhouse.io/v1/boards/dropbox/jobs
+2026-03-19 02:16:30,734 INFO Greenhouse: fetching https://boards-api.greenhouse.io/v1/boards/guidepoint/jobs
+2026-03-19 02:16:31,517 INFO Greenhouse: fetching https://boards-api.greenhouse.io/v1/boards/twilio/jobs
+2026-03-19 02:16:32,305 INFO Greenhouse: fetching https://boards-api.greenhouse.io/v1/boards/mongodb/jobs
+2026-03-19 02:16:33,314 INFO Greenhouse: fetching https://boards-api.greenhouse.io/v1/boards/coinbase/jobs
+2026-03-19 02:16:34,104 INFO Greenhouse: fetching https://boards-api.greenhouse.io/v1/boards/datadog/jobs
+2026-03-19 02:16:35,096 INFO Greenhouse: fetching https://boards-api.greenhouse.io/v1/boards/newrelic/jobs
+2026-03-19 02:16:35,876 INFO Greenhouse: fetching https://boards-api.greenhouse.io/v1/boards/pagerduty/jobs
+2026-03-19 02:16:36,651 INFO Greenhouse: fetching https://boards-api.greenhouse.io/v1/boards/launchdarkly/jobs
+2026-03-19 02:16:37,430 INFO Greenhouse: fetching https://boards-api.greenhouse.io/v1/boards/vercel/jobs
+2026-03-19 02:16:38,211 INFO Greenhouse: fetching https://boards-api.greenhouse.io/v1/boards/replit/jobs
+2026-03-19 02:16:42,524 WARNING Greenhouse: failed to fetch https://boards-api.greenhouse.io/v1/boards/replit/jobs after 3 retries
+2026-03-19 02:16:43,030 INFO Greenhouse: fetching https://boards-api.greenhouse.io/v1/boards/supabase/jobs
+2026-03-19 02:16:47,344 WARNING Greenhouse: failed to fetch https://boards-api.greenhouse.io/v1/boards/supabase/jobs after 3 retries
+2026-03-19 02:16:47,852 INFO Lever: fetching https://api.lever.co/v0/postings/github
+2026-03-19 02:16:57,143 WARNING Lever: failed to fetch https://api.lever.co/v0/postings/github after 3 retries
+2026-03-19 02:16:57,651 INFO Lever: fetching https://api.lever.co/v0/postings/shopify
+2026-03-19 02:17:04,285 WARNING Lever: failed to fetch https://api.lever.co/v0/postings/shopify after 3 retries
+2026-03-19 02:17:04,793 INFO Lever: fetching https://api.lever.co/v0/postings/square
+2026-03-19 02:17:11,969 WARNING Lever: failed to fetch https://api.lever.co/v0/postings/square after 3 retries
+2026-03-19 02:17:12,477 INFO Lever: fetching https://api.lever.co/v0/postings/robinhood
+2026-03-19 02:17:19,693 WARNING Lever: failed to fetch https://api.lever.co/v0/postings/robinhood after 3 retries
+2026-03-19 02:17:20,197 INFO Lever: fetching https://api.lever.co/v0/postings/coinbase
+2026-03-19 02:17:27,113 WARNING Lever: failed to fetch https://api.lever.co/v0/postings/coinbase after 3 retries
+2026-03-19 02:17:27,619 INFO Lever: fetching https://api.lever.co/v0/postings/zoom
+2026-03-19 02:17:35,301 WARNING Lever: failed to fetch https://api.lever.co/v0/postings/zoom after 3 retries
+2026-03-19 02:17:35,808 INFO Lever: fetching https://api.lever.co/v0/postings/slack
+2026-03-19 02:17:42,769 WARNING Lever: failed to fetch https://api.lever.co/v0/postings/slack after 3 retries
+2026-03-19 02:17:43,276 INFO Lever: fetching https://api.lever.co/v0/postings/figma
+2026-03-19 02:17:50,202 WARNING Lever: failed to fetch https://api.lever.co/v0/postings/figma after 3 retries
+2026-03-19 02:17:50,708 INFO Lever: fetching https://api.lever.co/v0/postings/notion
+2026-03-19 02:17:57,619 WARNING Lever: failed to fetch https://api.lever.co/v0/postings/notion after 3 retries
+2026-03-19 02:17:58,127 INFO Lever: fetching https://api.lever.co/v0/postings/datadog
+2026-03-19 02:18:05,088 WARNING Lever: failed to fetch https://api.lever.co/v0/postings/datadog after 3 retries
+2026-03-19 02:18:05,594 INFO Lever: fetching https://api.lever.co/v0/postings/newrelic
+2026-03-19 02:18:12,362 WARNING Lever: failed to fetch https://api.lever.co/v0/postings/newrelic after 3 retries
+2026-03-19 02:18:12,867 INFO Lever: fetching https://api.lever.co/v0/postings/pagerduty
+2026-03-19 02:18:25,894 WARNING Lever: failed to fetch https://api.lever.co/v0/postings/pagerduty after 3 retries
+2026-03-19 02:18:26,402 INFO Lever: fetching https://api.lever.co/v0/postings/auth0
+2026-03-19 02:18:34,390 WARNING Lever: failed to fetch https://api.lever.co/v0/postings/auth0 after 3 retries
+2026-03-19 02:18:34,896 INFO Lever: fetching https://api.lever.co/v0/postings/launchdarkly
+2026-03-19 02:18:43,496 WARNING Lever: failed to fetch https://api.lever.co/v0/postings/launchdarkly after 3 retries
+2026-03-19 02:18:44,004 INFO Lever: fetching https://api.lever.co/v0/postings/linear
+2026-03-19 02:18:51,996 WARNING Lever: failed to fetch https://api.lever.co/v0/postings/linear after 3 retries
+2026-03-19 02:18:52,555 INFO smartrecruiters: fetching https://jobs.cisco.com
+2026-03-19 02:18:54,093 INFO smartrecruiters: fetching https://careers.qualcomm.com
+2026-03-19 02:18:56,886 INFO smartrecruiters: fetching https://careers.broadcom.com
+2026-03-19 02:18:56,891 WARNING smartrecruiters: failed to scrape https://careers.broadcom.com: HTTPSConnectionPool(host='careers.broadcom.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host='careers.broadcom.com', port=443): Failed to resolve 'careers.broadcom.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-19 02:18:56,891 INFO smartrecruiters: fetching https://careers.intuit.com
+2026-03-19 02:18:59,051 INFO smartrecruiters: fetching https://careers.pypl.com
+2026-03-19 02:18:59,185 WARNING smartrecruiters: failed to scrape https://careers.pypl.com: 403 Client Error: Forbidden for url: https://careers.pypl.com/
+2026-03-19 02:18:59,187 INFO smartrecruiters: fetching https://careers.ebayinc.com
+2026-03-19 02:19:02,411 INFO smartrecruiters: fetching https://careers.autodesk.com
+2026-03-19 02:19:03,677 WARNING smartrecruiters: failed to scrape https://careers.autodesk.com: 403 Client Error: Forbidden for url: https://www.autodesk.com/careers/overview
+2026-03-19 02:19:03,678 INFO smartrecruiters: fetching https://careers.workday.com
+2026-03-19 02:19:03,700 WARNING smartrecruiters: failed to scrape https://careers.workday.com: HTTPSConnectionPool(host='careers.workday.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host='careers.workday.com', port=443): Failed to resolve 'careers.workday.com' ([Errno 8] nodename nor servname provided, or not known)"))
+2026-03-19 02:19:03,703 INFO Wrote 10 jobs to jobs.csv

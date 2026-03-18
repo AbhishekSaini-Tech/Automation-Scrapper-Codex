@@ -1,0 +1,26 @@
+2026-03-19 02:00:17,466 INFO Greenhouse: fetching https://boards-api.greenhouse.io/v1/boards/stripe/jobs
+2026-03-19 02:00:18,248 INFO Greenhouse: fetching https://boards-api.greenhouse.io/v1/boards/okta/jobs
+2026-03-19 02:00:20,065 INFO Greenhouse: fetching https://boards-api.greenhouse.io/v1/boards/dropbox/jobs
+2026-03-19 02:00:20,844 INFO Greenhouse: fetching https://boards-api.greenhouse.io/v1/boards/guidepoint/jobs
+2026-03-19 02:00:21,616 INFO Greenhouse: fetching https://boards-api.greenhouse.io/v1/boards/twilio/jobs
+2026-03-19 02:00:22,401 INFO Greenhouse: fetching https://boards-api.greenhouse.io/v1/boards/chartboost/jobs
+2026-03-19 02:00:23,177 INFO Greenhouse: fetching https://boards-api.greenhouse.io/v1/boards/coursera/jobs
+2026-03-19 02:00:23,935 INFO Greenhouse: fetching https://boards-api.greenhouse.io/v1/boards/crowdstrike/jobs
+2026-03-19 02:00:28,327 WARNING Greenhouse: failed to fetch https://boards-api.greenhouse.io/v1/boards/crowdstrike/jobs after 3 retries
+2026-03-19 02:00:28,832 INFO Greenhouse: fetching https://boards-api.greenhouse.io/v1/boards/everstream/jobs
+2026-03-19 02:00:37,886 WARNING Greenhouse: failed to fetch https://boards-api.greenhouse.io/v1/boards/everstream/jobs after 3 retries
+2026-03-19 02:00:38,394 INFO Greenhouse: fetching https://boards-api.greenhouse.io/v1/boards/fastly/jobs
+2026-03-19 02:00:39,168 INFO Greenhouse: fetching https://boards-api.greenhouse.io/v1/boards/guava/jobs
+2026-03-19 02:00:43,499 WARNING Greenhouse: failed to fetch https://boards-api.greenhouse.io/v1/boards/guava/jobs after 3 retries
+2026-03-19 02:00:44,004 INFO Greenhouse: fetching https://boards-api.greenhouse.io/v1/boards/mongodb/jobs
+2026-03-19 02:00:46,468 INFO Greenhouse: fetching https://boards-api.greenhouse.io/v1/boards/sumologic/jobs
+2026-03-19 02:00:47,244 INFO Greenhouse: fetching https://boards-api.greenhouse.io/v1/boards/tenable/jobs
+2026-03-19 02:00:51,571 WARNING Greenhouse: failed to fetch https://boards-api.greenhouse.io/v1/boards/tenable/jobs after 3 retries
+2026-03-19 02:00:52,079 INFO Greenhouse: fetching https://boards-api.greenhouse.io/v1/boards/vmware/jobs
+2026-03-19 02:00:57,590 WARNING Greenhouse: failed to fetch https://boards-api.greenhouse.io/v1/boards/vmware/jobs after 3 retries
+2026-03-19 02:00:58,093 INFO Lever: fetching https://api.lever.co/v0/postings/lever
+2026-03-19 02:00:59,854 INFO Lever: fetching https://api.lever.co/v0/postings/reddit
+2026-03-19 02:01:07,062 WARNING Lever: failed to fetch https://api.lever.co/v0/postings/reddit after 3 retries
+2026-03-19 02:01:07,570 INFO Lever: fetching https://api.lever.co/v0/postings/doordash
+2026-03-19 02:01:16,444 WARNING Lever: failed to fetch https://api.lever.co/v0/postings/doordash after 3 retries
+2026-03-19 02:01:16,951 INFO Wrote 10 jobs to jobs.csv
